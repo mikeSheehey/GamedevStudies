@@ -1,0 +1,14 @@
+#MSVC build extensions
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Linux extensions
+*.o
+*.out
+*.a
+*.so
+
+# Build
+build/
