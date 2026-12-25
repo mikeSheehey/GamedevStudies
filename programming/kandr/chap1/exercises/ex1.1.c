@@ -2,7 +2,7 @@
 
 int main()
 {
-	printf("hello, world\c");
+	printf("hello, nutsacks!\n");
 }
 
 
