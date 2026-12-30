@@ -15,13 +15,8 @@ int main(void)
 			while((c = getchar()) == ' ')
 				;
 		}
-
-		if (c != EOF)
-		{
-			putchar(c);
-		}
+		putchar(c);
 	}
-
 
 	return 0;
 
